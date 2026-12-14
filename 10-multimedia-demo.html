@@ -1,0 +1,37 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Multimedia Demo</title>
+    <style>body { font-family: Arial, sans-serif; max-width: 900px; margin: 20px auto; padding: 0 14px; } img, video, iframe { max-width: 100%; } section { margin-bottom: 28px; }</style>
+</head>
+<body>
+    <h1>HTML Multimedia Demo</h1>
+    <section>
+        <h2>Image</h2>
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+             alt="Computer circuit board" width="600">
+    </section>
+    <section>
+        <h2>Video</h2>
+        <video controls width="600" preload="metadata">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+            Your browser does not support the video element.
+        </video>
+    </section>
+    <section>
+        <h2>Audio</h2>
+        <audio controls>
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+    <section>
+        <h2>YouTube Video</h2>
+        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/tgbNymZ7vqY"
+            title="Sample YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+</body>
+</html>
