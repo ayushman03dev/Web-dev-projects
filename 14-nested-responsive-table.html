@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested and Responsive Tables</title>
+</head>
+<body>
+    <h1>Nested and Responsive Tables</h1>
+    <p>This example places a table inside a cell of another table. Without CSS, horizontal scrolling on small screens cannot be guaranteed.</p>
+    <table border="1">
+        <thead><tr><th scope="col">Roll No.</th><th scope="col">Name</th><th scope="col">Subjects and Marks</th><th scope="col">Result</th></tr></thead>
+        <tbody>
+            <tr><th scope="row">101</th><td>Aarav</td><td>
+                <table border="1">
+                    <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th></tr></thead>
+                    <tbody><tr><td>HTML</td><td>18</td></tr><tr><td>Maths</td><td>17</td></tr></tbody>
+                </table>
+            </td><td>Pass</td></tr>
+            <tr><th scope="row">102</th><td>Diya</td><td>HTML: 19, Maths: 16</td><td>Pass</td></tr>
+        </tbody>
+    </table>
+</body>
+</html>
