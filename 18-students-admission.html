@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Page</title>
+</head>
+<body>
+    <a href="#main-content">Skip to main content</a>
+    <header>
+        <h1>Student Admission Portal</h1>
+        <p>First-Year Undergraduate Admissions</p>
+    </header>
+    <nav aria-label="Main navigation">
+        <a href="#about">About</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#admission">Apply Now</a>
+    </nav>
+    <main id="main-content">
+        <section id="about">
+            <h2>Welcome</h2>
+            <p>This sample page demonstrates an accessible layout and a simple admission form.</p>
+        </section>
+        <section id="courses">
+            <h2>Available Courses</h2>
+            <table border="1">
+                <caption>Example undergraduate courses</caption>
+                <thead><tr><th scope="col">Course</th><th scope="col">Duration</th><th scope="col">Eligibility</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">B.Tech Computer Science</th><td>4 years</td><td>12th with required subjects</td></tr>
+                    <tr><th scope="row">B.Tech Information Technology</th><td>4 years</td><td>12th with required subjects</td></tr>
+                    <tr><th scope="row">BCA</th><td>3 years</td><td>12th pass</td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="admission">
+            <h2>Admission Application Form</h2>
+            <p>Fields marked required must be completed.</p>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Personal Details</legend>
+                    <label for="student-name">Full Name (required)</label><br>
+                    <input type="text" id="student-name" name="student-name" required minlength="2" maxlength="60" autocomplete="name">
+                    <br><br>
+                    <label for="student-email">Email Address (required)</label><br>
+                    <input type="email" id="student-email" name="student-email" required autocomplete="email">
+                    <br><br>
+                    <label for="student-phone">Mobile Number (10 digits, required)</label><br>
+                    <input type="tel" id="student-phone" name="student-phone" pattern="[0-9]{10}" title="Enter exactly 10 digits" required autocomplete="tel">
+                    <br><br>
+                    <label for="dob">Date of Birth (required)</label><br>
+                    <input type="date" id="dob" name="dob" required>
+                </fieldset>
+                <fieldset>
+                    <legend>Course Details</legend>
+                    <label for="course">Choose a course (required)</label><br>
+                    <select id="course" name="course" required>
+                        <option value="">-- Choose a course --</option>
+                        <option value="btech-cse">B.Tech Computer Science</option>
+                        <option value="btech-it">B.Tech Information Technology</option>
+                        <option value="bca">BCA</option>
+                    </select>
+                    <br><br>
+                    <label for="education">Last qualification (required)</label><br>
+                    <select id="education" name="education" required>
+                        <option value="">-- Select qualification --</option>
+                        <option value="12th">Class 12</option>
+                        <option value="diploma">Diploma</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <br><br>
+                    <label for="address">Address</label><br>
+                    <textarea id="address" name="address" rows="3" cols="40" autocomplete="street-address"></textarea>
+                </fieldset>
+                <button type="submit">Submit Application</button>
+                <button type="reset">Reset Form</button>
+            </form>
+        </section>
+    </main>
+    <footer><p>Student Admission Portal — Educational Demo</p></footer>
+</body>
+</html>h
