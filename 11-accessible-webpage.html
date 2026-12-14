@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Webpage</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 850px; margin: auto; padding: 20px; }
+        a:focus, button:focus { outline: 3px solid #e65100; outline-offset: 3px; }
+        .skip-link { position: absolute; left: -9999px; top: 0; background: white; padding: 10px; }
+        .skip-link:focus { left: 10px; }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header><h1>Accessible Web Page</h1><p>A simple page designed for more people to use.</p></header>
+    <nav aria-label="Main navigation"><a href="#about">About</a> | <a href="#resources">Resources</a></nav>
+    <main id="main-content">
+        <section id="about">
+            <h2>About This Page</h2>
+            <p>Use headings in order, meaningful links and text alternatives for images.</p>
+            <img src="https://www.w3.org/Icons/w3c_home.png" alt="W3C logo" width="90">
+        </section>
+        <section id="resources">
+            <h2>Resources</h2>
+            <p><a href="https://www.w3.org/WAI/" aria-label="Read the Web Accessibility Initiative resources">Web accessibility resources</a></p>
+        </section>
+        <button type="button" aria-label="Show a sample accessibility message" onclick="document.getElementById('message').textContent='Thanks for exploring accessible web design!'">Show message</button>
+        <p id="message" aria-live="polite"></p>
+    </main>
+    <footer><p>Made for Web Designing Workshop-1.</p></footer>
+</body>
+</html>
