@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive E-commerce Navbar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+        .navbar {
+            background: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+        }
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .links {
+            display: flex;
+            gap: 15px;
+            list-style: none;
+        }
+        .links a {
+            color: white;
+            text-decoration: none;
+        }
+        main {
+            text-align: center;
+            padding: 40px;
+        }
+        footer {
+            text-align: center;
+            background: #ddd;
+            padding: 10px;
+        }
+        @media (max-width: 650px) {
+            .navbar {
+                flex-direction: column;
+            }
+            .links {
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">ShopEasy</div>
+        <ul class="links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Offers</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Welcome to ShopEasy</h1>
+        <p>Find your favourite products at great prices.</p>
+    </main>
+
+    <footer>
+        <p>Name: Ayushman Kansal</p>
+        <p>Admission Number: 2026B01011085</p>
+    </footer>
+</body>
+</html>
