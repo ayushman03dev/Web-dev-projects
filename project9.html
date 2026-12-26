@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Product Grid</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f4f4f4;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            padding: 20px;
+        }
+        .product {
+            background: white;
+            border: 1px solid #ccc;
+            padding: 20px;
+        }
+        footer {
+            background: #ddd;
+            padding: 10px;
+        }
+        @media (max-width: 1024px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Our Products</h1>
+
+    <div class="grid">
+        <div class="product">
+            <h3>Laptop</h3>
+            <p>Price: &#8377;45000</p>
+        </div>
+        <div class="product">
+            <h3>Mobile</h3>
+            <p>Price: &#8377;15000</p>
+        </div>
+        <div class="product">
+            <h3>Headphones</h3>
+            <p>Price: &#8377;2000</p>
+        </div>
+        <div class="product">
+            <h3>Smart Watch</h3>
+            <p>Price: &#8377;3000</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Name: Ayushman Kansal</p>
+        <p>Admission Number: 2026B01011085</p>
+    </footer>
+</body>
+</html>
