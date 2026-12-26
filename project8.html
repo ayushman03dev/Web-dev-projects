@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile Cards</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f3f5f8;
+        }
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            width: 220px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+        .circle {
+            background: blue;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        footer {
+            margin-top: 25px;
+            background: #ddd;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Profile Cards</h1>
+
+    <div class="container">
+        <div class="card">
+            <div class="circle">AK</div>
+            <h3>Ayushman Kansal</h3>
+            <p>B.Tech CSE</p>
+            <p>1st Year</p>
+        </div>
+
+        <div class="card">
+            <div class="circle">AR</div>
+            <h3>Asha Rani</h3>
+            <p>B.Tech IT</p>
+            <p>1st Year</p>
+        </div>
+
+        <div class="card">
+            <div class="circle">RK</div>
+            <h3>Rohit Kumar</h3>
+            <p>B.Tech ECE</p>
+            <p>1st Year</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Name: Ayushman Kansal</p>
+        <p>Admission Number: 2026B01011085</p>
+    </footer>
+</body>
+</html>
