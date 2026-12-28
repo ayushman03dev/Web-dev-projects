@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayushman Kansal | Portfolio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: #eef3f8;
+      color: #253247;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    .site-header {
+      max-width: 980px;
+      margin: 28px auto 0;
+      padding: 24px 30px 18px;
+      color: white;
+      background-color: #244a70;
+      border: 1px solid #193a5b;
+      border-radius: 14px 14px 0 0;
+      box-shadow: 0 4px 14px #193a5b24;
+    }
+
+    .brand {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    .brand span {
+      font-weight: normal;
+    }
+
+    .tagline {
+      margin: 4px 0 0;
+      color: #d9e8f5;
+    }
+
+    .nav {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 18px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: #173b5e;
+    }
+
+    .nav a {
+      padding: 13px 18px;
+      color: white;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      transition: 0.2s;
+    }
+
+    .nav a:hover {
+      color: #173b5e;
+      background-color: #d8e9f7;
+    }
+
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 22px;
+    }
+
+    .card {
+      margin-bottom: 20px;
+      padding: 24px;
+      background-color: white;
+      border: 1px solid #d6e0e9;
+      border-radius: 12px;
+      box-shadow: 0 5px 16px #25324712;
+    }
+
+    .about-card {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .profile-photo {
+      width: 180px;
+      height: 210px;
+      object-fit: cover;
+      object-position: center top;
+      border: 4px solid #d9e8f5;
+      border-radius: 14px;
+      box-shadow: 0 3px 10px #25324722;
+    }
+
+    h1,
+    h2 {
+      margin: 0 0 10px;
+      color: #244a70;
+    }
+
+    h1 {
+      font-size: 1.65rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+    }
+
+    h3 {
+      margin: 0 0 6px;
+      color: #244a70;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    .admission {
+      color: #52677c;
+      font-weight: bold;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .skill-list span {
+      padding: 8px 14px;
+      color: white;
+      background-color: #3976a8;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px #173b5e24;
+    }
+
+    .skill-list span:nth-child(2) {
+      background-color: #398b83;
+    }
+
+    .skill-list span:nth-child(3) {
+      background-color: #b8833f;
+    }
+
+    .skill-list span:nth-child(4) {
+      background-color: #765e9d;
+    }
+
+    .project {
+      padding: 14px 0;
+      border-top: 1px solid #e3eaf0;
+    }
+
+    .project-note,
+    .contact-note {
+      color: #5e7083;
+      font-size: 0.94rem;
+    }
+
+    footer {
+      padding: 18px;
+      color: #eaf2f8;
+      background-color: #173b5e;
+      text-align: center;
+    }
+
+    /* Makes the page fit better on phones */
+    @media (max-width: 600px) {
+      .site-header {
+        margin: 12px 12px 0;
+        padding: 20px;
+      }
+
+      .brand {
+        font-size: 1.5rem;
+      }
+
+      .nav {
+        margin: 0 12px;
+        padding: 0 6px;
+      }
+
+      .nav a {
+        padding: 10px 11px;
+        font-size: 0.78rem;
+      }
+
+      main {
+        padding: 16px 12px;
+      }
+
+      .about-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .profile-photo {
+        width: 150px;
+        height: 175px;
+      }
+
+      .card {
+        padding: 19px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header" id="home">
+    <div class="brand">Ayushman Kansal <span>| Portfolio</span></div>
+    <p class="tagline">First-year student at ABES Engineering College</p>
+  </header>
+
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section class="card about-card" id="about">
+      <img
+  class="profile-photo"
+  src="/Users/apple/Downloads/WhatsApp Image 2026-12-28 at 15.21.29.jpeg"
+  alt="Profile photo of Ayushman Kansal"
+>
+
+      <div>
+        <h1>About Me</h1>
+        <p>
+          Hello! I am Ayushman Kansal, a first-year student at ABES Engineering
+          College. I am learning the basics of web development and enjoy
+          building simple, useful webpages. This portfolio is my first step in
+          sharing what I learn.
+        </p>
+        <p class="admission">Admission No.: 2026B01011085</p>
+      </div>
+    </section>
+
+    <section class="card" id="skills">
+      <h2>Technical Skills</h2>
+      <p>I am currently learning these skills:</p>
+
+      <div class="skill-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Basic C Programming</span>
+        <span>Problem Solving</span>
+      </div>
+    </section>
+
+    <section class="card" id="projects">
+      <h2>Academic Projects</h2>
+
+      <article class="project">
+        <h3>Personal Portfolio Webpage</h3>
+        <p>
+          A simple webpage made with HTML and CSS. It introduces me and shows
+          my skills and project work.
+        </p>
+        <p class="project-note">Status: Beginner project in progress</p>
+      </article>
+
+      <article class="project">
+        <h3>More projects coming soon</h3>
+        <p>
+          As I learn more, I will add my class assignments and practice
+          projects here.
+        </p>
+      </article>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>Contact</h2>
+      <p><strong>Student:</strong> Ayushman Kansal</p>
+      <p><strong>College:</strong> ABES Engineering College</p>
+      <p><strong>Admission No.:</strong> 2026B01011085</p>
+      <p class="contact-note">
+        Add your email address here if your teacher asks for contact details.
+      </p>
+    </section>
+  </main>
+
+  <footer>© 2026 Ayushman Kansal · Student Portfolio</footer>
+</body>
+</html>
+```
